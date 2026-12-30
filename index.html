@@ -790,6 +790,19 @@
     footer .wrap{flex-direction:column;}
     footer .foot-cols{gap:40px;}
   }
+  @media (max-width:880px){ .hero{overflow-x:clip;} }
+  /* ===== TÉLÉPHONE : haut et bas de page dans la largeur de l'écran ===== */
+  @media (max-width:600px){
+    .nav{padding:14px 18px; gap:12px;}
+    .brand{font-size:21px; line-height:1.15;}
+    .brand .mark{width:42px; height:42px; flex-shrink:0; font-size:17px;}
+    .nav > div:last-child{flex-direction:column; gap:4px !important;}
+    .nav > div:last-child > img{width:64px !important; height:64px !important;}
+    .nav > div:last-child > span{font-size:10px !important; text-align:center;}
+    .practical > *{min-width:0;}
+    .addr-block p{overflow-wrap:anywhere;}
+    footer .foot-cols{flex-wrap:wrap; gap:28px 40px;}
+  }
 </style>
 <link rel="canonical" href="https://www.pharmacie-issy-epinettes.fr/">
 </head>
