@@ -693,6 +693,17 @@
     footer .wrap{flex-direction:column;}
     footer .foot-cols{gap:40px;}
   }
+  /* ===== TÉLÉPHONE ET TABLETTE : tout tient dans la largeur de l'écran ===== */
+  @media (max-width:760px){
+    div[style*="grid-template-columns:repeat("]{grid-template-columns:1fr !important;}
+  }
+  @media (max-width:600px){
+    .nav{padding:14px 18px; gap:12px;}
+    .brand{font-size:21px; line-height:1.15;}
+    .nav .tel{font-size:15px;}
+    .brand .mark{width:42px; height:42px; flex-shrink:0; font-size:17px;}
+    footer .foot-cols{flex-wrap:wrap; gap:28px 40px;}
+  }
 </style>
 
 <link rel="canonical" href="https://www.pharmacie-issy-epinettes.fr/conseils-vaccination-meningocoque.html">
